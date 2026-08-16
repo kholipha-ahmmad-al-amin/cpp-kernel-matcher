@@ -1,0 +1,17 @@
+{
+  "number": 194,
+  "name": "cpp-kernel-matcher",
+  "title": "CPP Kernel Matcher",
+  "niche": "image convolution performance comparison",
+  "target_user": "computer vision learners",
+  "primary_skill": "C++ optimization",
+  "secondary_skills": "Matcher, validation, documentation, privacy-aware sample data",
+  "stack": "cpp",
+  "kind": "cpp",
+  "workflow": "rank candidates to needs using transparent feature overlap for image convolution performance comparison.",
+  "input_data": "candidate and requirement records",
+  "expected_output": "ranked matches with explanations",
+  "uniqueness": "Domain cpp-kernel addresses image convolution performance comparison; workflow matcher uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 20,
+  "workflow_index": 4
+}
